@@ -1,0 +1,376 @@
+Daily Performance Report – -no value-
+Date: 2025-08-05
+Raw Calls: 1009
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 172
+
+Daily Performance Report – ACA - Adolicious  - OutBound - $25/120s
+Date: 2025-08-05
+Raw Calls: 2
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 1
+
+Daily Performance Report – ACA - Inbound Call Shaper
+Date: 2025-08-05
+Raw Calls: 5
+Converted Calls: 2
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 4
+
+Daily Performance Report – ACA - Persistent Policy - Skull T1 - PPC - Regular ACA
+Date: 2025-08-05
+Raw Calls: 1
+Converted Calls: 1
+Sales (Revenue): $20.00
+RPC: $20.00
+Duplicates: 0
+
+Daily Performance Report – ACA - Prime Marketcare One - $55 per Sale
+Date: 2025-08-05
+Raw Calls: 2
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 0
+
+Daily Performance Report – ATUM LEGAL - MVA - $132/150s
+Date: 2025-08-05
+Raw Calls: 2
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 0
+
+Daily Performance Report – Allcalls.io - Final Expense - $40/90s
+Date: 2025-08-05
+Raw Calls: 28
+Converted Calls: 9
+Sales (Revenue): $360.00
+RPC: $12.86
+Duplicates: 6
+
+Daily Performance Report – Allcalls.io T1 - Final Expense - $40/90s
+Date: 2025-08-05
+Raw Calls: 16
+Converted Calls: 7
+Sales (Revenue): $280.00
+RPC: $17.50
+Duplicates: 1
+
+Daily Performance Report – Allcalls.io T2 - Final Expense - $40/90s
+Date: 2025-08-05
+Raw Calls: 18
+Converted Calls: 6
+Sales (Revenue): $240.00
+RPC: $13.33
+Duplicates: 2
+
+Daily Performance Report – FE - Adsync English Static
+Date: 2025-08-05
+Raw Calls: 21
+Converted Calls: 14
+Sales (Revenue): $238.00
+RPC: $11.33
+Duplicates: 7
+
+Daily Performance Report – FE - EnrollHere - $20/10s
+Date: 2025-08-05
+Raw Calls: 4
+Converted Calls: 3
+Sales (Revenue): $60.00
+RPC: $15.00
+Duplicates: 1
+
+Daily Performance Report – FE - EnrollHere - $55/120s
+Date: 2025-08-05
+Raw Calls: 3
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 2
+
+Daily Performance Report – FE - Ignite - RTB
+Date: 2025-08-05
+Raw Calls: 42
+Converted Calls: 23
+Sales (Revenue): $628.00
+RPC: $14.95
+Duplicates: 10
+
+Daily Performance Report – FE - NWM (Vendor 6) - RTB
+Date: 2025-08-05
+Raw Calls: 1
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 0
+
+Daily Performance Report – FE - Rya Digital - $53/90s
+Date: 2025-08-05
+Raw Calls: 47
+Converted Calls: 23
+Sales (Revenue): $1219.00
+RPC: $25.94
+Duplicates: 5
+
+Daily Performance Report – FE - Upbeat - Dynamic
+Date: 2025-08-05
+Raw Calls: 33
+Converted Calls: 19
+Sales (Revenue): $291.94
+RPC: $8.85
+Duplicates: 2
+
+Daily Performance Report – FE - WeGenerate - EXT - T2
+Date: 2025-08-05
+Raw Calls: 6
+Converted Calls: 4
+Sales (Revenue): $103.20
+RPC: $17.20
+Duplicates: 2
+
+Daily Performance Report – FE TV Downsell - Callshaper
+Date: 2025-08-05
+Raw Calls: 8
+Converted Calls: 1
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 4
+
+Daily Performance Report – Healthylabs Callshaper DID
+Date: 2025-08-05
+Raw Calls: 365
+Converted Calls: 35
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 130
+
+Daily Performance Report – Leadnomics - Medi Line - Dynamic
+Date: 2025-08-05
+Raw Calls: 10
+Converted Calls: 9
+Sales (Revenue): $107.30
+RPC: $10.73
+Duplicates: 3
+
+Daily Performance Report – MVA - Hearo - CPA
+Date: 2025-08-05
+Raw Calls: 7
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 0
+
+Daily Performance Report – Medicare  - Expert Media - Ping
+Date: 2025-08-05
+Raw Calls: 1
+Converted Calls: 1
+Sales (Revenue): $5.00
+RPC: $5.00
+Duplicates: 0
+
+Daily Performance Report – Medicare - Leadnomics - T2
+Date: 2025-08-05
+Raw Calls: 27
+Converted Calls: 14
+Sales (Revenue): $160.18
+RPC: $5.93
+Duplicates: 9
+
+Daily Performance Report – Medicare - Pitch Perfect - updated - EJ Test - Pitch Perfect - ej test
+Date: 2025-08-05
+Raw Calls: 96
+Converted Calls: 84
+Sales (Revenue): $588.00
+RPC: $6.12
+Duplicates: 13
+
+Daily Performance Report – Medicare - Policy Bind - C001
+Date: 2025-08-05
+Raw Calls: 47
+Converted Calls: 34
+Sales (Revenue): $312.46
+RPC: $6.65
+Duplicates: 9
+
+Daily Performance Report – Medicare - Policy Bind - F023
+Date: 2025-08-05
+Raw Calls: 3
+Converted Calls: 2
+Sales (Revenue): $42.42
+RPC: $14.14
+Duplicates: 0
+
+Daily Performance Report – Medicare - Policy Bind - Rtb
+Date: 2025-08-05
+Raw Calls: 5
+Converted Calls: 4
+Sales (Revenue): $37.88
+RPC: $7.58
+Duplicates: 2
+
+Daily Performance Report – Medicare - Policy Bind - T003
+Date: 2025-08-05
+Raw Calls: 13
+Converted Calls: 8
+Sales (Revenue): $201.20
+RPC: $15.48
+Duplicates: 0
+
+Daily Performance Report – Medicare - Policy Bind - T039
+Date: 2025-08-05
+Raw Calls: 24
+Converted Calls: 12
+Sales (Revenue): $240.79
+RPC: $10.03
+Duplicates: 2
+
+Daily Performance Report – Medicare - Ray Advertising - RTB
+Date: 2025-08-05
+Raw Calls: 4
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 1
+
+Daily Performance Report – Medicare - UNITY SENIOR HEALTH -  Sip
+Date: 2025-08-05
+Raw Calls: 1
+Converted Calls: 0
+Sales (Revenue): $0.00
+RPC: $0.00
+Duplicates: 0
+
+Daily Performance Report – Medicare - Unity Senior Health - Dynamic RTB
+Date: 2025-08-05
+Raw Calls: 122
+Converted Calls: 51
+Sales (Revenue): $647.88
+RPC: $5.31
+Duplicates: 28
+
+Daily Performance Report – Medicare - WBW - $18 raw call
+Date: 2025-08-05
+Raw Calls: 35
+Converted Calls: 35
+Sales (Revenue): $630.00
+RPC: $18.00
+Duplicates: 3
+
+Daily Performance Report – Medicare - WeGenerate - EXT - MCC - T2
+Date: 2025-08-05
+Raw Calls: 34
+Converted Calls: 29
+Sales (Revenue): $239.25
+RPC: $7.04
+Duplicates: 7
+
+Daily Performance Report – Medicare - WeGenerate - Short Duration - RTB
+Date: 2025-08-05
+Raw Calls: 14
+Converted Calls: 13
+Sales (Revenue): $154.70
+RPC: $11.05
+Duplicates: 1
+
+Daily Performance Report – Medicare - WeGenrate - EXT - T2
+Date: 2025-08-05
+Raw Calls: 14
+Converted Calls: 12
+Sales (Revenue): $104.00
+RPC: $7.43
+Duplicates: 1
+
+Daily Performance Report – Medicare -Providence - Updated
+Date: 2025-08-05
+Raw Calls: 212
+Converted Calls: 150
+Sales (Revenue): $1050.00
+RPC: $4.95
+Duplicates: 43
+
+Daily Performance Report – Naked Media - Medicare T2 RTB
+Date: 2025-08-05
+Raw Calls: 23
+Converted Calls: 15
+Sales (Revenue): $90.00
+RPC: $3.91
+Duplicates: 7
+
+Daily Performance Report – Naked Media - Medicare T3 RTB
+Date: 2025-08-05
+Raw Calls: 1
+Converted Calls: 1
+Sales (Revenue): $4.00
+RPC: $4.00
+Duplicates: 0
+
+Daily Performance Report – P50 - Home Internet - $3/1s
+Date: 2025-08-05
+Raw Calls: 211
+Converted Calls: 194
+Sales (Revenue): $582.00
+RPC: $2.76
+Duplicates: 17
+
+Daily Performance Report – Providence - Medicare - Ping
+Date: 2025-08-05
+Raw Calls: 97
+Converted Calls: 88
+Sales (Revenue): $616.00
+RPC: $6.35
+Duplicates: 7
+
+Daily Performance Report – QueueLeads - Med Long Duration - $25/120s
+Date: 2025-08-05
+Raw Calls: 1
+Converted Calls: 1
+Sales (Revenue): $9.00
+RPC: $9.00
+Duplicates: 0
+
+Daily Performance Report – QueueLeads - Medicare - $9/15s
+Date: 2025-08-05
+Raw Calls: 5
+Converted Calls: 3
+Sales (Revenue): $27.00
+RPC: $5.40
+Duplicates: 2
+
+Daily Performance Report – QueueLeads - Medicare Brokering- $11/15s
+Date: 2025-08-05
+Raw Calls: 31
+Converted Calls: 23
+Sales (Revenue): $253.00
+RPC: $8.16
+Duplicates: 2
+
+Daily Performance Report – Rank Media Agency - FE - RTB
+Date: 2025-08-05
+Raw Calls: 17
+Converted Calls: 7
+Sales (Revenue): $172.55
+RPC: $10.15
+Duplicates: 4
+
+Daily Performance Report – SSDI - Ifficient - $36/120 - Transfers
+Date: 2025-08-05
+Raw Calls: 47
+Converted Calls: 3
+Sales (Revenue): $108.00
+RPC: $2.30
+Duplicates: 2
+
+Daily Performance Report – Unity Senior Health #2
+Date: 2025-08-05
+Raw Calls: 46
+Converted Calls: 19
+Sales (Revenue): $357.50
+RPC: $7.77
+Duplicates: 9
+

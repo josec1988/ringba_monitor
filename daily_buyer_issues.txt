@@ -1,0 +1,75 @@
+ACA - Adolicious  - OutBound - $25/120s : High Duplicates
+ACA - Inbound Call Shaper : High Duplicates
+ACA - Inbound Call Shaper : Conv Rate Shift >5pp
+ACA - Persistent Policy - Skull T1 - PPC - Regular ACA : Revenue Spike >50%
+ACA - Persistent Policy - Skull T1 - PPC - Regular ACA : Conv Rate Shift >5pp
+ATUM LEGAL - MVA - $132/150s : Revenue Drop >25%
+ATUM LEGAL - MVA - $132/150s : Conv Rate Shift >5pp
+Allcalls.io - Final Expense - $40/90s : High Duplicates
+Allcalls.io - Final Expense - $40/90s : Revenue Spike >50%
+Allcalls.io - Final Expense - $40/90s : Conv Rate Shift >5pp
+Allcalls.io T1 - Final Expense - $40/90s : Revenue Spike >50%
+Allcalls.io T1 - Final Expense - $40/90s : Conv Rate Shift >5pp
+Allcalls.io T2 - Final Expense - $40/90s : Revenue Spike >50%
+Allcalls.io T2 - Final Expense - $40/90s : Conv Rate Shift >5pp
+FE - Adsync English Static : High Duplicates
+FE - Adsync English Static : Revenue Spike >50%
+FE - EnrollHere - $20/10s : High Duplicates
+FE - EnrollHere - $20/10s : Revenue Spike >50%
+FE - EnrollHere - $55/120s : High Duplicates
+FE - EnrollHere - $55/120s : Revenue Drop >25%
+FE - EnrollHere - $55/120s : Conv Rate Shift >5pp
+FE - Ignite - RTB : High Duplicates
+FE - Ignite - RTB : Revenue Spike >50%
+FE - Rya Digital - $53/90s : Revenue Spike >50%
+FE - Rya Digital - $53/90s : Conv Rate Shift >5pp
+FE - Upbeat - Dynamic : Revenue Spike >50%
+FE - Upbeat - Dynamic : Conv Rate Shift >5pp
+FE - WeGenerate - EXT - T2 : High Duplicates
+FE - WeGenerate - EXT - T2 : Revenue Spike >50%
+FE - WeGenerate - EXT - T2 : Conv Rate Shift >5pp
+FE TV Downsell - Callshaper : High Duplicates
+FE TV Downsell - Callshaper : Conv Rate Shift >5pp
+Healthylabs Callshaper DID : High Duplicates
+Leadnomics - Medi Line - Dynamic : High Duplicates
+Leadnomics - Medi Line - Dynamic : Revenue Spike >50%
+Leadnomics - Medi Line - Dynamic : Conv Rate Shift >5pp
+Medicare - Leadnomics - T2 : High Duplicates
+Medicare - Leadnomics - T2 : Revenue Spike >50%
+Medicare - Pitch Perfect - updated - EJ Test - Pitch Perfect - ej test : Revenue Spike >50%
+Medicare - Policy Bind - C001 : Revenue Spike >50%
+Medicare - Policy Bind - F023 : Revenue Spike >50%
+Medicare - Policy Bind - F023 : Conv Rate Shift >5pp
+Medicare - Policy Bind - Rtb : High Duplicates
+Medicare - Policy Bind - Rtb : Conv Rate Shift >5pp
+Medicare - Policy Bind - T003 : Revenue Spike >50%
+Medicare - Policy Bind - T003 : Conv Rate Shift >5pp
+Medicare - Policy Bind - T039 : Revenue Spike >50%
+Medicare - Ray Advertising - RTB : High Duplicates
+Medicare - Ray Advertising - RTB : Revenue Drop >25%
+Medicare - Ray Advertising - RTB : Conv Rate Shift >5pp
+Medicare - UNITY SENIOR HEALTH -  Sip : Revenue Drop >25%
+Medicare - UNITY SENIOR HEALTH -  Sip : Conv Rate Shift >5pp
+Medicare - Unity Senior Health - Dynamic RTB : High Duplicates
+Medicare - WBW - $18 raw call : Revenue Spike >50%
+Medicare - WeGenerate - EXT - MCC - T2 : High Duplicates
+Medicare - WeGenerate - EXT - MCC - T2 : Revenue Spike >50%
+Medicare - WeGenerate - EXT - MCC - T2 : Conv Rate Shift >5pp
+Medicare - WeGenerate - Short Duration - RTB : Revenue Spike >50%
+Medicare - WeGenrate - EXT - T2 : Revenue Spike >50%
+Medicare -Providence - Updated : High Duplicates
+Naked Media - Medicare T2 RTB : High Duplicates
+Naked Media - Medicare T2 RTB : Revenue Spike >50%
+Naked Media - Medicare T3 RTB : Conv Rate Shift >5pp
+P50 - Home Internet - $3/1s : Revenue Spike >50%
+Providence - Medicare - Ping : Revenue Spike >50%
+QueueLeads - Med Long Duration - $25/120s : Revenue Drop >25%
+QueueLeads - Med Long Duration - $25/120s : Conv Rate Shift >5pp
+QueueLeads - Medicare - $9/15s : High Duplicates
+QueueLeads - Medicare - $9/15s : Conv Rate Shift >5pp
+QueueLeads - Medicare Brokering- $11/15s : Revenue Spike >50%
+Rank Media Agency - FE - RTB : High Duplicates
+Rank Media Agency - FE - RTB : Revenue Spike >50%
+Rank Media Agency - FE - RTB : Conv Rate Shift >5pp
+Unity Senior Health #2 : Revenue Spike >50%
+Unity Senior Health #2 : Conv Rate Shift >5pp

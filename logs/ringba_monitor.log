@@ -1,0 +1,1296 @@
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-28T21%3A00%3A00Z&endDate=2025-07-28T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-28T22%3A00%3A00Z&endDate=2025-07-28T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-28T23%3A00%3A00Z&endDate=2025-07-29T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T00%3A00%3A00Z&endDate=2025-07-29T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T01%3A00%3A00Z&endDate=2025-07-29T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T02%3A00%3A00Z&endDate=2025-07-29T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T03%3A00%3A00Z&endDate=2025-07-29T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T04%3A00%3A00Z&endDate=2025-07-29T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T05%3A00%3A00Z&endDate=2025-07-29T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T06%3A00%3A00Z&endDate=2025-07-29T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T07%3A00%3A00Z&endDate=2025-07-29T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T08%3A00%3A00Z&endDate=2025-07-29T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T09%3A00%3A00Z&endDate=2025-07-29T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T10%3A00%3A00Z&endDate=2025-07-29T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T11%3A00%3A00Z&endDate=2025-07-29T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T12%3A00%3A00Z&endDate=2025-07-29T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T13%3A00%3A00Z&endDate=2025-07-29T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T14%3A00%3A00Z&endDate=2025-07-29T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T15%3A00%3A00Z&endDate=2025-07-29T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T16%3A00%3A00Z&endDate=2025-07-29T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T17%3A00%3A00Z&endDate=2025-07-29T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T18%3A00%3A00Z&endDate=2025-07-29T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T19%3A00%3A00Z&endDate=2025-07-29T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T20%3A00%3A00Z&endDate=2025-07-29T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T21%3A00%3A00Z&endDate=2025-07-29T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T22%3A00%3A00Z&endDate=2025-07-29T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-29T23%3A00%3A00Z&endDate=2025-07-30T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T00%3A00%3A00Z&endDate=2025-07-30T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T01%3A00%3A00Z&endDate=2025-07-30T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T02%3A00%3A00Z&endDate=2025-07-30T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T03%3A00%3A00Z&endDate=2025-07-30T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T04%3A00%3A00Z&endDate=2025-07-30T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T05%3A00%3A00Z&endDate=2025-07-30T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T06%3A00%3A00Z&endDate=2025-07-30T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T07%3A00%3A00Z&endDate=2025-07-30T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T08%3A00%3A00Z&endDate=2025-07-30T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T09%3A00%3A00Z&endDate=2025-07-30T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T10%3A00%3A00Z&endDate=2025-07-30T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T11%3A00%3A00Z&endDate=2025-07-30T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T12%3A00%3A00Z&endDate=2025-07-30T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T13%3A00%3A00Z&endDate=2025-07-30T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T14%3A00%3A00Z&endDate=2025-07-30T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T15%3A00%3A00Z&endDate=2025-07-30T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T16%3A00%3A00Z&endDate=2025-07-30T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T17%3A00%3A00Z&endDate=2025-07-30T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T18%3A00%3A00Z&endDate=2025-07-30T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T19%3A00%3A00Z&endDate=2025-07-30T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T20%3A00%3A00Z&endDate=2025-07-30T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T21%3A00%3A00Z&endDate=2025-07-30T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T22%3A00%3A00Z&endDate=2025-07-30T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-30T23%3A00%3A00Z&endDate=2025-07-31T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T00%3A00%3A00Z&endDate=2025-07-31T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T01%3A00%3A00Z&endDate=2025-07-31T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T02%3A00%3A00Z&endDate=2025-07-31T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T03%3A00%3A00Z&endDate=2025-07-31T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T04%3A00%3A00Z&endDate=2025-07-31T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T05%3A00%3A00Z&endDate=2025-07-31T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T06%3A00%3A00Z&endDate=2025-07-31T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T07%3A00%3A00Z&endDate=2025-07-31T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T08%3A00%3A00Z&endDate=2025-07-31T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T09%3A00%3A00Z&endDate=2025-07-31T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T10%3A00%3A00Z&endDate=2025-07-31T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T11%3A00%3A00Z&endDate=2025-07-31T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T12%3A00%3A00Z&endDate=2025-07-31T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T13%3A00%3A00Z&endDate=2025-07-31T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T14%3A00%3A00Z&endDate=2025-07-31T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T15%3A00%3A00Z&endDate=2025-07-31T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T16%3A00%3A00Z&endDate=2025-07-31T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T17%3A00%3A00Z&endDate=2025-07-31T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T18%3A00%3A00Z&endDate=2025-07-31T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T19%3A00%3A00Z&endDate=2025-07-31T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T20%3A00%3A00Z&endDate=2025-07-31T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T21%3A00%3A00Z&endDate=2025-07-31T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T22%3A00%3A00Z&endDate=2025-07-31T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-07-31T23%3A00%3A00Z&endDate=2025-08-01T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T00%3A00%3A00Z&endDate=2025-08-01T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T01%3A00%3A00Z&endDate=2025-08-01T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T02%3A00%3A00Z&endDate=2025-08-01T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T03%3A00%3A00Z&endDate=2025-08-01T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T04%3A00%3A00Z&endDate=2025-08-01T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T05%3A00%3A00Z&endDate=2025-08-01T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T06%3A00%3A00Z&endDate=2025-08-01T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T07%3A00%3A00Z&endDate=2025-08-01T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T08%3A00%3A00Z&endDate=2025-08-01T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T09%3A00%3A00Z&endDate=2025-08-01T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T10%3A00%3A00Z&endDate=2025-08-01T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T11%3A00%3A00Z&endDate=2025-08-01T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T12%3A00%3A00Z&endDate=2025-08-01T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T13%3A00%3A00Z&endDate=2025-08-01T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T14%3A00%3A00Z&endDate=2025-08-01T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T15%3A00%3A00Z&endDate=2025-08-01T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T16%3A00%3A00Z&endDate=2025-08-01T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T17%3A00%3A00Z&endDate=2025-08-01T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T18%3A00%3A00Z&endDate=2025-08-01T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T19%3A00%3A00Z&endDate=2025-08-01T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T20%3A00%3A00Z&endDate=2025-08-01T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T21%3A00%3A00Z&endDate=2025-08-01T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T22%3A00%3A00Z&endDate=2025-08-01T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-01T23%3A00%3A00Z&endDate=2025-08-02T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T00%3A00%3A00Z&endDate=2025-08-02T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T01%3A00%3A00Z&endDate=2025-08-02T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T02%3A00%3A00Z&endDate=2025-08-02T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T03%3A00%3A00Z&endDate=2025-08-02T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T04%3A00%3A00Z&endDate=2025-08-02T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T05%3A00%3A00Z&endDate=2025-08-02T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T06%3A00%3A00Z&endDate=2025-08-02T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T07%3A00%3A00Z&endDate=2025-08-02T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T08%3A00%3A00Z&endDate=2025-08-02T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T09%3A00%3A00Z&endDate=2025-08-02T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T10%3A00%3A00Z&endDate=2025-08-02T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T11%3A00%3A00Z&endDate=2025-08-02T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T12%3A00%3A00Z&endDate=2025-08-02T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T13%3A00%3A00Z&endDate=2025-08-02T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T14%3A00%3A00Z&endDate=2025-08-02T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T15%3A00%3A00Z&endDate=2025-08-02T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T16%3A00%3A00Z&endDate=2025-08-02T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T17%3A00%3A00Z&endDate=2025-08-02T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T18%3A00%3A00Z&endDate=2025-08-02T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T19%3A00%3A00Z&endDate=2025-08-02T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T20%3A00%3A00Z&endDate=2025-08-02T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T21%3A00%3A00Z&endDate=2025-08-02T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T22%3A00%3A00Z&endDate=2025-08-02T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-02T23%3A00%3A00Z&endDate=2025-08-03T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T00%3A00%3A00Z&endDate=2025-08-03T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T01%3A00%3A00Z&endDate=2025-08-03T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T02%3A00%3A00Z&endDate=2025-08-03T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T03%3A00%3A00Z&endDate=2025-08-03T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T04%3A00%3A00Z&endDate=2025-08-03T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T05%3A00%3A00Z&endDate=2025-08-03T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T06%3A00%3A00Z&endDate=2025-08-03T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T07%3A00%3A00Z&endDate=2025-08-03T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T08%3A00%3A00Z&endDate=2025-08-03T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T09%3A00%3A00Z&endDate=2025-08-03T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T10%3A00%3A00Z&endDate=2025-08-03T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T11%3A00%3A00Z&endDate=2025-08-03T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T12%3A00%3A00Z&endDate=2025-08-03T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T13%3A00%3A00Z&endDate=2025-08-03T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T14%3A00%3A00Z&endDate=2025-08-03T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T15%3A00%3A00Z&endDate=2025-08-03T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T16%3A00%3A00Z&endDate=2025-08-03T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T17%3A00%3A00Z&endDate=2025-08-03T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T18%3A00%3A00Z&endDate=2025-08-03T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T19%3A00%3A00Z&endDate=2025-08-03T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T20%3A00%3A00Z&endDate=2025-08-03T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T21%3A00%3A00Z&endDate=2025-08-03T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T22%3A00%3A00Z&endDate=2025-08-03T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-03T23%3A00%3A00Z&endDate=2025-08-04T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T00%3A00%3A00Z&endDate=2025-08-04T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T01%3A00%3A00Z&endDate=2025-08-04T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T02%3A00%3A00Z&endDate=2025-08-04T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T03%3A00%3A00Z&endDate=2025-08-04T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T04%3A00%3A00Z&endDate=2025-08-04T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T05%3A00%3A00Z&endDate=2025-08-04T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T06%3A00%3A00Z&endDate=2025-08-04T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T07%3A00%3A00Z&endDate=2025-08-04T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T08%3A00%3A00Z&endDate=2025-08-04T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T09%3A00%3A00Z&endDate=2025-08-04T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T10%3A00%3A00Z&endDate=2025-08-04T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T11%3A00%3A00Z&endDate=2025-08-04T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T12%3A00%3A00Z&endDate=2025-08-04T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T13%3A00%3A00Z&endDate=2025-08-04T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T14%3A00%3A00Z&endDate=2025-08-04T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T15%3A00%3A00Z&endDate=2025-08-04T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T16%3A00%3A00Z&endDate=2025-08-04T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T17%3A00%3A00Z&endDate=2025-08-04T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T18%3A00%3A00Z&endDate=2025-08-04T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T19%3A00%3A00Z&endDate=2025-08-04T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T20%3A00%3A00Z&endDate=2025-08-04T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T21%3A00%3A00Z&endDate=2025-08-04T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T22%3A00%3A00Z&endDate=2025-08-04T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-04T23%3A00%3A00Z&endDate=2025-08-05T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T00%3A00%3A00Z&endDate=2025-08-05T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T01%3A00%3A00Z&endDate=2025-08-05T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T02%3A00%3A00Z&endDate=2025-08-05T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T03%3A00%3A00Z&endDate=2025-08-05T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T04%3A00%3A00Z&endDate=2025-08-05T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T05%3A00%3A00Z&endDate=2025-08-05T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T06%3A00%3A00Z&endDate=2025-08-05T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T07%3A00%3A00Z&endDate=2025-08-05T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T08%3A00%3A00Z&endDate=2025-08-05T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T09%3A00%3A00Z&endDate=2025-08-05T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T10%3A00%3A00Z&endDate=2025-08-05T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T11%3A00%3A00Z&endDate=2025-08-05T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T12%3A00%3A00Z&endDate=2025-08-05T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T13%3A00%3A00Z&endDate=2025-08-05T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T14%3A00%3A00Z&endDate=2025-08-05T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T15%3A00%3A00Z&endDate=2025-08-05T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T16%3A00%3A00Z&endDate=2025-08-05T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T17%3A00%3A00Z&endDate=2025-08-05T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T18%3A00%3A00Z&endDate=2025-08-05T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T19%3A00%3A00Z&endDate=2025-08-05T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T20%3A00%3A00Z&endDate=2025-08-05T21%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T21%3A00%3A00Z&endDate=2025-08-05T22%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T22%3A00%3A00Z&endDate=2025-08-05T23%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-05T23%3A00%3A00Z&endDate=2025-08-06T00%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T00%3A00%3A00Z&endDate=2025-08-06T01%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T01%3A00%3A00Z&endDate=2025-08-06T02%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T02%3A00%3A00Z&endDate=2025-08-06T03%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T03%3A00%3A00Z&endDate=2025-08-06T04%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T04%3A00%3A00Z&endDate=2025-08-06T05%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T05%3A00%3A00Z&endDate=2025-08-06T06%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T06%3A00%3A00Z&endDate=2025-08-06T07%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T07%3A00%3A00Z&endDate=2025-08-06T08%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T08%3A00%3A00Z&endDate=2025-08-06T09%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T09%3A00%3A00Z&endDate=2025-08-06T10%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T10%3A00%3A00Z&endDate=2025-08-06T11%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T11%3A00%3A00Z&endDate=2025-08-06T12%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T12%3A00%3A00Z&endDate=2025-08-06T13%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T13%3A00%3A00Z&endDate=2025-08-06T14%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T14%3A00%3A00Z&endDate=2025-08-06T15%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T15%3A00%3A00Z&endDate=2025-08-06T16%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T16%3A00%3A00Z&endDate=2025-08-06T17%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T17%3A00%3A00Z&endDate=2025-08-06T18%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T18%3A00%3A00Z&endDate=2025-08-06T19%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T19%3A00%3A00Z&endDate=2025-08-06T20%3A00%3A00Z
+Traceback (most recent call last):
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/fetch_and_tier.py", line 30, in <module>
+    resp.raise_for_status()
+  File "/home/jose-coreas/standard-conversions/projects/ringba_monitor/venv/lib/python3.12/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://api.ringba.com/v2/RAf1699e65c6c043f0ad28d13a8f95923b/calllogs/export/csv?startDate=2025-08-06T20%3A00%3A00Z&endDate=2025-08-06T21%3A00%3A00Z
