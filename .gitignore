@@ -1,0 +1,15 @@
+# Python artifacts
+venv/
+__pycache__/
+*.py[cod]
+
+# Data files
+*.csv
+historical_aggregates.csv
+
+# Logs
+logs/
+*.log
+
+# Windows build artifacts
+*.ppk
